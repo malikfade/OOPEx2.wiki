@@ -9,6 +9,7 @@ This is the third project we do this Semester .. and it is about Developing a Da
 3-A Function that Connects two nodes and creating a new edge between them.
 
 4-Some Functions that add nodes and some other that remove nodes aswell.
+
 And some other functions.
 
 In this project we are able to make a Gui window and use it to draw the graph we implemented.
@@ -23,4 +24,6 @@ In this project we are able to make a Gui window and use it to draw the graph we
 [DGraph](https://github.com/malikfade/OOPEx2/wiki/DGraph): This class containing the nodes and the edges. has the ability to make changes in the nodes and make new edges.
 
 [Graph_Algo](https://github.com/malikfade/OOPEx2/wiki/Graph_Algo): This class has methods for the "regular" Graph Theory algorithms.
+
+[TheGraphGui](https://github.com/malikfade/OOPEx2/wiki/TheGraphGui) : This class make a Gui window to represent a graph and use the Graph_Algo on it (use the functions and represent it on the Gui window while it is still up).
 
