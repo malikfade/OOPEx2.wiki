@@ -14,3 +14,4 @@ In this project we are able to make a Gui window and use it to draw the graph we
 * [Node](https://github.com/malikfade/OOPEx2/wiki/Node) : This class creates graph nodes so that we can work with them.
 * [Edge](https://github.com/malikfade/OOPEx2/wiki/Edge) : This class creates graph edges so that we an work with them.
 
+[DGraph](https://github.com/malikfade/OOPEx2/wiki/DGraph): This class containing the nodes and the edges. has the ability to make changes in the nodes and make new edges.
