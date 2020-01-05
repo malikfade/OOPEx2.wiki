@@ -11,4 +11,5 @@ In this project we are able to make a Gui window and use it to draw the graph we
 
 **Classes:**
 * DGraph:This is the main data structure in our project,It has the nodes and the edges. And it is Able to make changes in the nodes and make new edges.
-* Node
+* [Node](https://github.com/malikfade/OOPEx2/wiki/Node) : This class create graph nodes so that we can work with them.
+* 
