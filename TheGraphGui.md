@@ -10,24 +10,22 @@
 
 
 **TheGraphGui's Functions:**
+1. paint -Paints the nodes and edge of the graph with specific colors. 
 
-1. Init Original Graph - to init back the graph we started the program with.
+1. initGUI -Initiates the graph we want to work on.
 
-2. Init from File - to init a new graph from file.
+1. actionPerformed - The action we wish to perform using Switch Case .
 
-3. Save as File - to save the current graph to a file.
+1. mouseClicked - Gives the mouse event of this specific case.
 
-4. Save as PNG - to save an image of our current graph.
+1. mousePressed - Gives the mouse event of this specific case.
 
-5. Draw new-Added Nodes - to repaint the graph and add new-added nodes or edges to the gui.
+1. mouseReleased - Gives the mouse event of this specific case.
 
-6. IsConnected - send a little Gui window to tell you if the graph is connected or not.
+1. mouseEntered - Gives the mouse event of this specific case.
 
-7. Shortest path Distance - send a little Gui window to ask you for nodes to check the distance between, then Print it.
+1. mouseExited - Gives the mouse event of this specific case.
 
-8. Show Shortest Path - send a little Gui window to ask for nodes, then compute the shortest path, and draw it.
-
-9. The Salesman Problem - send a little Gui window to ask for the nodes you want to visit, then draw a path accordingly.
 
 
 
