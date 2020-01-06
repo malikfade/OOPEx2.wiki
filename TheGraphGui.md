@@ -12,19 +12,19 @@
 **TheGraphGui's Functions:**
 1. paint -Paints the nodes and edge of the graph with specific colors. 
 
-1. initGUI -Initiates the graph we want to work on.
+2. initGUI -Initiates the graph we want to work on.
 
-1. actionPerformed - The action we wish to perform using Switch Case .
+3. actionPerformed - The action we wish to perform using Switch Case .
 
-1. mouseClicked - Gives the mouse event of this specific case.
+4. mouseClicked - Gives the mouse event of this specific case.
 
-1. mousePressed - Gives the mouse event of this specific case.
+5. mousePressed - Gives the mouse event of this specific case.
 
-1. mouseReleased - Gives the mouse event of this specific case.
+6. mouseReleased - Gives the mouse event of this specific case.
 
-1. mouseEntered - Gives the mouse event of this specific case.
+7. mouseEntered - Gives the mouse event of this specific case.
 
-1. mouseExited - Gives the mouse event of this specific case.
+8. mouseExited - Gives the mouse event of this specific case.
 
 
 
