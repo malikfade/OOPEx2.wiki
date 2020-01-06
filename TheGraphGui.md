@@ -29,33 +29,5 @@
 
 9. The Salesman Problem - send a little Gui window to ask for the nodes you want to visit, then draw a path accordingly.
 
-10. copy - Deep copy.
-
-11. Youmyneighbour - Checks if two nodes are connected.
-
-12. istherepath - used to check if there is a path between 2 nodes.
-
-13. shuffle- based on java's shuffle method.
-
-14. alltargetvisited- checks if all target nodes have been visited.
-
-15. infinity- Method that check if there are nodes that weight infinity.
-
-16. UunvisitedMin- Creates a list of unvisited nodes.
-
-17. dijakstra-
-* The famous dijakstra algorithm for calculating the paths from a selected node.
-* to all other nodes in graph.
-* for further reading Visit this site:
-https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
-
-18. Reverse-reverse graph's edges,  for each edge, replace dest with source.
-
-19. DFS-
-The famous DFS algorithm:
-* used for traversing a graph.
-* for further reading visit this site:
-* https://en.wikipedia.org/wiki/Depth-first_search
-
 
 
